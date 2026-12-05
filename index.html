@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yoni Pedro's student portfolio featuring software engineering, AI, IT, and web development projects.">
+  <title>Yoni Pedro | Student Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="logo" href="#home">YP<span>.</span></a>
+      <button class="menu-button" id="menu-button" type="button"
+        aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+      <nav id="primary-navigation" class="navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme-button" class="theme-button" type="button" aria-label="Switch color theme">Light mode</button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="hero section">
+      <div class="hero-content">
+        <p class="eyebrow">COLLEGE STUDENT • ASPIRING DEVELOPER</p>
+        <h1>Hi, I'm <span>Yoni Pedro.</span></h1>
+        <h2>Interested in software engineering, AI, and technology.</h2>
+        <p class="hero-text">I'm a college student building my skills in programming and web development. I enjoy learning how technology can solve real problems and make everyday life easier.</p>
+        <div class="hero-buttons">
+          <a class="button primary-button" href="#projects">View my projects</a>
+          <a class="button secondary-button" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="images/profile.jpg" alt="Photo of Yoni Pedro" class="profile-picture">
+        <div class="avatar" aria-hidden="true">YP</div>
+        <p class="card-label">CURRENT FOCUS</p>
+        <h3>Learning by building</h3>
+        <p>Web development · Programming · AI · IT</p>
+        <div class="status"><span></span> Open to learning opportunities</div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>I'm Yoni Pedro, a college student interested in software engineering and the ways technology continues to change the world. I'm currently developing my skills through coursework, personal projects, and hands-on practice.</p>
+          <p>Some areas I'm interested in are artificial intelligence, front-end development, information technology, and DevOps. My goal is to keep improving as a programmer, gain real-world experience, and eventually work on useful technology products.</p>
+        </div>
+        <aside class="info-card">
+          <h3>What I'm working toward</h3>
+          <ul>
+            <li>Building a stronger programming foundation</li>
+            <li>Creating projects for my portfolio</li>
+            <li>Learning more about AI and cloud tools</li>
+            <li>Finding an internship where I can grow</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-soft">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I'M LEARNING</p>
+        <h2>Skills & Interests</h2>
+        <p>These are technologies and topics I have studied or am currently practicing.</p>
+      </div>
+      <div class="skill-tags">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Java</span>
+        <span>Git & GitHub</span><span>Responsive Design</span><span>AI</span><span>IT Support</span><span>DevOps</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>Skills and learning areas</caption>
+          <thead><tr><th scope="col">Area</th><th scope="col">What I can practice</th><th scope="col">Current focus</th></tr></thead>
+          <tbody>
+            <tr><td>Web Development</td><td>HTML, CSS, page layout</td><td>Building responsive pages</td></tr>
+            <tr><td>Programming</td><td>JavaScript and Java basics</td><td>Logic and problem solving</td></tr>
+            <tr><td>Tools</td><td>Git and GitHub</td><td>Version control and publishing</td></tr>
+            <tr><td>Technology</td><td>AI, IT, and DevOps concepts</td><td>Learning through small projects</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I'VE BEEN WORKING ON</p>
+        <h2>My Projects</h2>
+        <p>Here are three projects that show my interests and the skills I want to keep developing.</p>
+      </div>
+      <div id="project-gallery" class="project-grid" aria-live="polite"></div>
+      <p class="small-note">These are beginner portfolio projects created to practice web development and JavaScript.</p>
+    </section>
+
+    <section id="contact" class="section section-soft">
+      <div class="section-heading">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Contact Me</h2>
+        <p>Have a question or want to connect? Send a message using the form below.</p>
+      </div>
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required minlength="2" maxlength="60" placeholder="Your name">
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com">
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="reason">What would you like to discuss?</label>
+          <select id="reason" name="reason" required>
+            <option value="">Choose one</option>
+            <option>Internship opportunity</option>
+            <option>Project collaboration</option>
+            <option>General question</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required minlength="10" maxlength="1000" placeholder="Write your message here..."></textarea>
+        </div>
+        <div class="form-field checkbox-field">
+          <input id="reply" name="reply" type="checkbox">
+          <label for="reply">I would like a reply when possible.</label>
+        </div>
+        <div class="form-field">
+          <label for="contact-method">Preferred contact method</label>
+          <select id="contact-method" name="contact-method">
+            <option>Email</option><option>Phone</option><option>No preference</option>
+          </select>
+        </div>
+        <button class="button primary-button" type="submit">Submit message</button>
+        <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Yoni Pedro. Built with HTML, CSS, and JavaScript.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+</body>
+</html>
