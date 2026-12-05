@@ -1,0 +1,128 @@
+* { 
+    box-sizing: border-box; 
+}
+
+html { 
+    scroll-behavior: smooth; 
+}
+body { 
+    margin: 0; 
+    font-family: Arial, sans-serif; 
+    color: #18342e; 
+    background: #f5f8f2; 
+    line-height: 1.6; 
+}
+.top { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 18px 7%; 
+    background: #fff; 
+}
+.brand { 
+    color: #173d32; 
+    font-size: 1.3rem; 
+    font-weight: bold; 
+    text-decoration: none; 
+}
+.brand span, .hero h1 span { 
+    color: #5b9b65; 
+}
+nav { 
+    display: flex; 
+    gap: 18px; 
+}
+nav a { 
+    color: #254d40; 
+    text-decoration: none; 
+}
+.hero { 
+    padding: 90px 8%; 
+    background: linear-gradient(120deg, #e0efdf, #f7f8ee); 
+}
+.hero h1 { 
+    font-size: clamp(2.3rem, 6vw, 4rem); 
+    line-height: 1.1; 
+    margin: 12px 0; 
+}
+.hero p:not(.tag) { 
+    max-width: 620px; 
+}
+.tag { 
+    color: #4d8958; 
+    font-size: .75rem; 
+    font-weight: bold; 
+    letter-spacing: 2px; 
+}
+.button { 
+    display: inline-block; 
+    margin-top: 14px; 
+    padding: 11px 17px; 
+    background: #286347; 
+    color: white; 
+    border-radius: 7px; 
+    text-decoration: none; 
+}
+.content { 
+    max-width: 1050px; 
+    margin: auto; 
+    padding: 55px 22px; 
+}
+.content h2 { 
+    font-size: 2rem; 
+    margin: 5px 0 15px; 
+}
+.tip { 
+    background: #e3efdf; 
+    padding: 17px; 
+    border-left: 4px solid #5b9b65; 
+    border-radius: 6px; 
+    margin-top: 22px; 
+}
+.cards { 
+    display: grid; 
+    grid-template-columns: 1fr; 
+    gap: 16px; 
+}
+.card { 
+    background: white; 
+    padding: 22px; 
+    border-radius: 12px; 
+    box-shadow: 0 5px 18px #1b422011; 
+}
+.animal { 
+    font-size: 2.5rem; 
+}
+.card p { 
+    color: #52665d; 
+}
+.quiz { 
+    background: #eaf2e7; 
+    border-radius: 14px; 
+    margin-bottom: 45px; 
+}
+.answers { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 10px; 
+}
+button { 
+    padding: 10px 16px; 
+    border: 1px solid #286347; 
+    border-radius: 7px; 
+    background: white; 
+    color: #18342e; 
+    cursor: pointer; 
+}
+button:focus-visible, a:focus-visible { 
+    outline: 3px solid #e3a52e; 
+    outline-offset: 3px; 
+}
+footer { 
+    text-align: center; 
+    padding: 22px; 
+    background: #173d32; 
+    color: white; 
+}
+@media (min-width: 700px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 480px) { .top { align-items: flex-start; flex-direction: column; gap: 10px; } nav { flex-wrap: wrap; gap: 12px; } }
